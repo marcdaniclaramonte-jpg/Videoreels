@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Construcciones Hnos. Martínez | Reformas y Obra Nueva en Castellón</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #444;
+    line-height: 1.6;
+    font-size: 15px;
+  }
+  a { text-decoration: none; color: inherit; }
+
+  /* Top bar */
+  .topbar {
+    background: #2c3e50;
+    color: #cfd8e0;
+    font-size: 13px;
+    padding: 7px 0;
+  }
+  .topbar .wrap { max-width: 1050px; margin: 0 auto; padding: 0 20px; display: flex; justify-content: space-between; }
+
+  /* Header */
+  header {
+    background: #fff;
+    border-bottom: 1px solid #e2e2e2;
+    padding: 18px 0;
+  }
+  header .wrap { max-width: 1050px; margin: 0 auto; padding: 0 20px; display: flex; justify-content: space-between; align-items: center; }
+  .logo { font-size: 22px; font-weight: bold; color: #2c3e50; }
+  .logo span { color: #e67e22; }
+  nav a { margin-left: 22px; font-size: 14px; color: #555; font-weight: bold; }
+  nav a:hover { color: #e67e22; }
+
+  /* Hero */
+  .hero {
+    background: linear-gradient(rgba(44,62,80,0.72), rgba(44,62,80,0.72)),
+      repeating-linear-gradient(45deg, #7f8c8d, #7f8c8d 40px, #95a5a6 40px, #95a5a6 80px);
+    color: #fff;
+    text-align: center;
+    padding: 85px 20px;
+  }
+  .hero h1 { font-size: 38px; margin-bottom: 15px; font-weight: bold; }
+  .hero p { font-size: 18px; margin-bottom: 26px; font-weight: normal; opacity: 0.95; }
+  .btn {
+    display: inline-block;
+    background: #e67e22;
+    color: #fff;
+    padding: 13px 30px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 15px;
+  }
+  .btn:hover { background: #d35400; }
+
+  /* Services */
+  .seccion { max-width: 1050px; margin: 0 auto; padding: 60px 20px; }
+  .seccion h2 { text-align: center; color: #2c3e50; font-size: 28px; margin-bottom: 8px; }
+  .seccion .subt { text-align: center; color: #999; margin-bottom: 40px; font-size: 15px; }
+  .servicios { display: flex; gap: 25px; flex-wrap: wrap; justify-content: center; }
+  .servicio {
+    flex: 1 1 280px;
+    border: 1px solid #e5e5e5;
+    border-radius: 5px;
+    padding: 28px 22px;
+    text-align: center;
+  }
+  .servicio .ico {
+    width: 60px; height: 60px;
+    background: #f4f6f7;
+    border-radius: 50%;
+    margin: 0 auto 16px;
+    line-height: 60px;
+    font-size: 26px;
+  }
+  .servicio h3 { color: #2c3e50; font-size: 18px; margin-bottom: 10px; }
+  .servicio p { color: #777; font-size: 14px; }
+
+  /* About */
+  .about { background: #f8f9fa; }
+  .about .wrap { max-width: 1050px; margin: 0 auto; padding: 60px 20px; display: flex; gap: 40px; align-items: center; flex-wrap: wrap; }
+  .about .txt { flex: 1 1 340px; }
+  .about .txt h2 { color: #2c3e50; font-size: 28px; margin-bottom: 16px; }
+  .about .txt p { color: #666; margin-bottom: 14px; }
+  .about .img {
+    flex: 1 1 300px;
+    height: 240px;
+    background: repeating-linear-gradient(45deg, #bdc3c7, #bdc3c7 20px, #cbd1d4 20px, #cbd1d4 40px);
+    border-radius: 5px;
+    display: flex; align-items: center; justify-content: center;
+    color: #7f8c8d; font-size: 14px;
+  }
+
+  /* Stats */
+  .stats { background: #2c3e50; color: #fff; }
+  .stats .wrap { max-width: 1050px; margin: 0 auto; padding: 45px 20px; display: flex; justify-content: space-around; flex-wrap: wrap; text-align: center; gap: 20px; }
+  .stats .num { font-size: 36px; font-weight: bold; color: #e67e22; }
+  .stats .lbl { font-size: 14px; opacity: 0.85; }
+
+  /* CTA */
+  .cta { text-align: center; padding: 60px 20px; background: #f8f9fa; }
+  .cta h2 { color: #2c3e50; font-size: 26px; margin-bottom: 12px; }
+  .cta p { color: #777; margin-bottom: 24px; }
+
+  /* Footer */
+  footer { background: #22303f; color: #9aa8b5; font-size: 13px; }
+  footer .wrap { max-width: 1050px; margin: 0 auto; padding: 35px 20px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 20px; }
+  footer h4 { color: #fff; font-size: 15px; margin-bottom: 12px; }
+  footer .col { flex: 1 1 200px; }
+  footer .col p { margin-bottom: 6px; }
+  .copy { text-align: center; padding: 14px; background: #1a252f; color: #7f8c8d; font-size: 12px; }
+
+  @media (max-width: 600px) {
+    nav { display: none; }
+    .hero h1 { font-size: 28px; }
+  }
+</style>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="wrap">
+      <span>&#9742; 964 00 00 00 &nbsp; | &nbsp; &#9993; info@construccionesmartinez.es</span>
+      <span>Lun - Vie: 8:00 - 18:00</span>
+    </div>
+  </div>
+
+  <header>
+    <div class="wrap">
+      <div class="logo">Construcciones <span>Martínez</span></div>
+      <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Servicios</a>
+        <a href="#">Nosotros</a>
+        <a href="#">Obras</a>
+        <a href="#">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>Construcción y reformas en Castellón</h1>
+    <p>Más de 30 años de experiencia al servicio de nuestros clientes</p>
+    <a href="#" class="btn">Solicitar presupuesto</a>
+  </section>
+
+  <section class="seccion">
+    <h2>Nuestros servicios</h2>
+    <p class="subt">Ofrecemos soluciones integrales para su proyecto</p>
+    <div class="servicios">
+      <div class="servicio">
+        <div class="ico">&#127959;</div>
+        <h3>Obra nueva</h3>
+        <p>Construcción de viviendas y naves industriales llave en mano.</p>
+      </div>
+      <div class="servicio">
+        <div class="ico">&#128296;</div>
+        <h3>Reformas</h3>
+        <p>Reformas integrales de viviendas, locales y comunidades.</p>
+      </div>
+      <div class="servicio">
+        <div class="ico">&#127968;</div>
+        <h3>Rehabilitación</h3>
+        <p>Rehabilitación de fachadas, cubiertas y estructuras.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="about">
+    <div class="wrap">
+      <div class="txt">
+        <h2>Sobre nosotros</h2>
+        <p>Construcciones Hnos. Martínez es una empresa familiar fundada en 1987 y dedicada al sector de la construcción en la provincia de Castellón.</p>
+        <p>Contamos con un equipo de profesionales cualificados y comprometidos con la calidad y el cumplimiento de los plazos de entrega.</p>
+        <p>Nuestro objetivo es la satisfacción del cliente en cada uno de nuestros proyectos.</p>
+      </div>
+      <div class="img">[ imagen equipo de obra ]</div>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="wrap">
+      <div><div class="num">30+</div><div class="lbl">Años de experiencia</div></div>
+      <div><div class="num">500</div><div class="lbl">Obras realizadas</div></div>
+      <div><div class="num">100%</div><div class="lbl">Clientes satisfechos</div></div>
+      <div><div class="num">15</div><div class="lbl">Profesionales</div></div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <h2>¿Tiene un proyecto en mente?</h2>
+    <p>Contáctenos y le haremos un presupuesto sin compromiso</p>
+    <a href="#" class="btn">Contactar ahora</a>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="col">
+        <h4>Construcciones Martínez</h4>
+        <p>Empresa constructora en Castellón desde 1987.</p>
+      </div>
+      <div class="col">
+        <h4>Contacto</h4>
+        <p>&#9742; 964 00 00 00</p>
+        <p>&#9993; info@construccionesmartinez.es</p>
+        <p>C/ Ejemplo 12, Castellón</p>
+      </div>
+      <div class="col">
+        <h4>Horario</h4>
+        <p>Lunes a Viernes</p>
+        <p>8:00 - 18:00</p>
+      </div>
+    </div>
+    <div class="copy">© 2020 Construcciones Hnos. Martínez S.L. · Todos los derechos reservados · Aviso legal</div>
+  </footer>
+
+</body>
+</html>
